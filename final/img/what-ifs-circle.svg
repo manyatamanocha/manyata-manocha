@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+  <title id="title">Currently turning a few more "what ifs" into reality</title>
+  <style>
+    .gaze { animation: glance 4.8s ease-in-out infinite; }
+    @keyframes glance {
+      0%, 100% { transform: translateX(0); }
+      18%, 32% { transform: translateX(12px); }
+      62%, 76% { transform: translateX(-12px); }
+    }
+    @media (prefers-reduced-motion: reduce) { .gaze { animation: none; } }
+  </style>
+  <circle cx="200" cy="200" r="198" fill="#ded5f5"/>
+  <g text-anchor="middle" fill="#161616" font-family="system-ui,sans-serif">
+    <text x="200" y="81" font-size="20">Currently turning a few more</text>
+    <g fill="white" stroke="#161616" stroke-width="1.6">
+      <ellipse cx="164" cy="171" rx="32" ry="45"/>
+      <ellipse cx="236" cy="171" rx="32" ry="45"/>
+    </g>
+    <g class="gaze"><circle cx="164" cy="174" r="14"/><circle cx="236" cy="174" r="14"/></g>
+    <text x="200" y="281" font-size="45" font-weight="700" letter-spacing="-1.5">"what ifs"</text>
+    <text x="200" y="321" font-family="Georgia,serif" font-style="italic" font-size="34" fill="#734237">into reality</text>
+  </g>
+</svg>
