@@ -28,3 +28,6 @@
   .ab-bl, .ab-br { bottom: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { .ab-pic { transition: none; } }
+/* sofa cartoon lower, beside the first paragraph; the paragraph makes room for it */
+@media (min-width: 861px) { .ab-tr { top: calc(4% + 110px); right: 0; } .ab-copy #about-text, #about-text { --n: clamp(0px, calc((1900px - 100vw) * .24), 220px); width: calc(100% - var(--m, 0px) - var(--n)); margin-right: var(--n); } }
+@media (max-width: 860px) { .ab-tr { top: 40px; } }
