@@ -53,3 +53,19 @@
   .jny.jn-on .jn-card, .jny.jn-on .jn-core > * { opacity: 1; transform: none; transition: none; }
   .jn-node { transition: none; }
 }
+
+/* The Journey stays closed until its button is clicked. */
+.jn-toggle { display: flex; justify-content: center; padding: clamp(36px, 6vw, 72px) 16px; }
+.jn-toggle .btn { cursor: pointer; font-family: var(--mono); font-size: 17px; }
+.jny[hidden] { display: none; }
+.jny:not([hidden]) { padding-top: 0; }
+.jny .jn-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 480px) { .jn-toggle .btn { font-size: 15px; padding: 13px 18px; white-space: nowrap; } }
+/* Round arrow button inside, and a highlight that never stops. */
+.jn-toggle .btn { position: relative; gap: 14px; padding-right: 12px; background: #fff1e8; border-color: var(--sun); }
+.jn-toggle .btn span { display: inline-grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--sun); color: #fff; font-size: 22px; line-height: 1; animation: jn-nudge 1.4s ease-in-out infinite; }
+.jn-toggle .btn::after { content: ""; position: absolute; inset: -2px; border: 3px solid var(--sun); pointer-events: none; animation: jn-ring 1.6s ease-out infinite; }
+@keyframes jn-nudge { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(3px); } }
+@keyframes jn-ring { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(1.14, 1.5); opacity: 0; } }
+@media (max-width: 480px) { .jn-toggle .btn { gap: 10px; padding: 9px 9px 9px 16px; } .jn-toggle .btn span { width: 32px; height: 32px; font-size: 19px; } }
+@media (prefers-reduced-motion: reduce) { .jn-toggle .btn span, .jn-toggle .btn::after { animation: none; } .jn-toggle .btn { box-shadow: 0 0 0 5px rgba(228,111,58,.35), 5px 5px 0 var(--line); } }
