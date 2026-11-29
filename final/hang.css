@@ -64,3 +64,8 @@
 @media (max-width: 1040px) { .hang { grid-template-columns: minmax(0, 1fr); } .hang .hitem:nth-child(n) { --drop: 32px; } }
 @media (max-width: 560px) { .hang .hfront { min-height: 500px; } }
 @media (max-width: 860px) { .hang-head img { width: 102px; } }
+/* heading a little to the left, cartoon 20% bigger */
+.hang-head > div { position: relative; left: -12px; }
+.hang-head img { width: clamp(154px, 16.3vw, 204px); }
+@media (min-width: 1300px) { .hang-head > div { left: -60px; } }
+@media (max-width: 860px) { .hang-head img { width: 122px; } }
