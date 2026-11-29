@@ -31,3 +31,8 @@
 /* sofa cartoon lower, beside the first paragraph; the paragraph makes room for it */
 @media (min-width: 861px) { .ab-tr { top: calc(4% + 110px); right: 0; } .ab-copy #about-text, #about-text { --n: clamp(0px, calc((1900px - 100vw) * .24), 220px); width: calc(100% - var(--m, 0px) - var(--n)); margin-right: var(--n); } }
 @media (max-width: 860px) { .ab-tr { top: 40px; } }
+/* the four opening buttons stay on one line on wider screens */
+@media (min-width: 1000px) {
+  header.sky-hero .btns { flex-wrap: nowrap; max-width: none; width: max-content; gap: clamp(8px, .8vw, 14px); position: relative; z-index: 3; }
+  header.sky-hero .btns .btn { white-space: nowrap; flex: none; gap: .35em; font-size: clamp(11.5px, 1.08vw, 18px); padding: .85em .95em; }
+}
