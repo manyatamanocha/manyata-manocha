@@ -1,38 +1,26 @@
 .working-notes {
-  box-sizing: border-box;
-  margin: 0 auto;
-  max-width: 1160px;
-  padding: clamp(3rem, 7vw, 6rem) clamp(1.25rem, 4vw, 3rem);
-  color: #202523;
-  scroll-margin-top: 5rem;
+  max-width: 1200px;
+  margin: clamp(3rem, 7vw, 7rem) auto;
+  font: 400 18px/1.55 var(--sans);
+  color: var(--ink);
 }
-.working-notes h2, .working-notes h3 {
-  margin: 0;
-  font-family: Georgia, serif;
-  font-weight: 500;
-  letter-spacing: -.035em;
-  line-height: 1.12;
-}
-.working-notes h2 { font-size: clamp(2.8rem, 6vw, 5rem); }
-.working-notes p, .working-notes summary, .working-notes a {
-  font-family: system-ui, sans-serif;
-  line-height: 1.6;
-}
-.working-notes .working-intro { margin: .75rem 0 2.5rem; }
-.working-notes article {
-  display: grid;
-  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
-  gap: clamp(2rem, 6vw, 6rem);
-  padding: clamp(1.75rem, 4vw, 3rem) 0;
-  border-top: 1px solid #838e92;
-}
-.working-notes article:last-child { border-bottom: 1px solid #838e92; }
-.working-notes h3 { font-size: clamp(1.7rem, 3vw, 2.6rem); max-width: 18ch; }
-.working-notes article p { margin: 0 0 .75rem; max-width: 52ch; }
-.working-notes a { color: #83370e; text-decoration: underline; text-underline-offset: .22em; }
-.working-notes details { margin-top: 1.25rem; }
-.working-notes summary { cursor: pointer; font-size: .95rem; }
-.working-notes details[open] summary { margin-bottom: .65rem; }
-@media (max-width: 680px) {
-  .working-notes article { grid-template-columns: 1fr; gap: 1rem; }
+.working-notes header { margin-bottom: 1.5rem; }
+.working-notes h2 { margin: 0; font: 700 clamp(32px, 4vw, 58px)/1.15 var(--mono); letter-spacing: -.06em; }
+.working-notes header p { margin: .5rem 0 0; color: var(--dim); }
+.notes-switch { margin: 0; padding: 0; border: 0; min-width: 0; position: relative; }
+.notes-switch legend, .notes-switch input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.notes-switch label { display: inline-block; padding: .65rem .9rem; cursor: pointer; font-weight: 600; border-bottom: 3px solid transparent; }
+.notes-switch input:checked + label { border-color: #ae481d; color: #813810; }
+.notes-switch input:focus-visible + label { outline: 2px solid currentColor; outline-offset: -2px; }
+.notes-switch article { display: none; padding: clamp(1.3rem, 3vw, 3.2rem); gap: clamp(1.3rem, 4vw, 4rem); grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); align-items: center; background: #fffdfa; border-block: 1px solid #a9aaa7; }
+#approach-think:checked ~ .note-think, #approach-solve:checked ~ .note-solve, #approach-build:checked ~ .note-build { display: grid; }
+.notes-switch small { font: 600 13px/1.4 var(--mono); color: #88401b; }
+.notes-switch h3 { margin: .8rem 0; max-width: 17ch; font: 600 clamp(27px, 3.2vw, 48px)/1.08 var(--sans); letter-spacing: -.045em; }
+.notes-switch article p { margin: 0 0 1.3rem; max-width: 42ch; }
+.notes-switch article a { display: table; margin-top: .55rem; font-size: 16px; font-weight: 600; text-underline-offset: .22em; }
+.notes-switch img { display: block; width: 100%; aspect-ratio: 1.6; object-fit: contain; background: #f1f1ed; }
+@media (max-width: 700px) {
+  .notes-switch article { grid-template-columns: 1fr; }
+  .notes-switch label { font-size: clamp(12px, 3.5vw, 16px); padding: .7rem .25rem; }
+  .working-notes { font-size: 16px; }
 }
