@@ -58,3 +58,16 @@
 @media (prefers-reduced-motion: reduce) { .cc, .cc-art svg *, .cc summary::after { transition: none !important; } }
 .mind .cc-end, .cc-head p { text-wrap: balance; }
 .mind h2 { font-size: min(clamp(33.6px, 4.48vw, 60.8px), calc((100vw - 54px) / 14.9)); white-space: nowrap; }  /* one line, 20% smaller */
+.mind .cc-hero { margin: -8px 0 clamp(40px, 6vw, 72px); }  /* no frame: the picture sits on the page itself */
+.cc-hero img { display: block; width: 100%; height: auto; }
+.cc-head { container-type: inline-size; }
+.mind .cc-head h2 { font-size: min(clamp(33.6px, 4.48vw, 60.8px), 6.7cqw); }  /* never wider than the cards */
+/* each thought bubble is a link to its card */
+.cc-hero { position: relative; }
+.cc-spot { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 255, 255, .38), rgba(255, 255, 255, 0)); opacity: 0; transition: opacity .25s; }
+.cc-spot:hover, .cc-spot:focus-visible { opacity: 1; }
+.mind .cc-spot:focus-visible { outline: 3px solid var(--ink); outline-offset: 0; }
+.mind .cc { scroll-margin-top: 28px; }
+.mind .cc:focus { outline: none; }
+.mind .cc:target { transform: translate(-4px, -4px); box-shadow: 8px 8px 0 var(--line); }
+@media (prefers-reduced-motion: reduce) { .cc-spot { transition: none; } }
