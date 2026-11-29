@@ -1,0 +1,5 @@
+/* thinking cartoon to the right of the Inside My Mind title */
+#mind .mx-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+#mind .mx-head h2 { min-width: 0; }
+#mind .mx-girl { display: block; flex: none; width: clamp(150px, 20vw, 250px); height: auto; }
+@media (max-width: 760px) { #mind .mx-head { flex-direction: column; align-items: flex-start; } #mind .mx-girl { width: 140px; align-self: flex-end; } }
