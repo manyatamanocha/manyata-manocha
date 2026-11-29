@@ -126,3 +126,15 @@
 @keyframes think-side { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: none; } }
 @media (max-width: 680px) { .cc-stage { padding: 0 10px; } }
 @media (prefers-reduced-motion: reduce) { .mind .cc-stage .cc-hero { transition: none; } .cc-stage .think-box { animation: none; } }
+/* pointing at a cloud lights that cloud, following its own shape */
+.cc-hero .cloud-lift { position: absolute; left: 0; top: 0; width: 100%; height: auto; pointer-events: none; opacity: 0; transition: opacity .22s ease, transform .22s cubic-bezier(.2, .7, .2, 1), filter .22s ease; }
+.cc-hero:has(.tb-think:hover, .tb-think:focus-visible, .tb-think[aria-expanded="true"]) .lift-think,
+.cc-hero:has(.tb-work:hover, .tb-work:focus-visible, .tb-work[aria-expanded="true"]) .lift-work,
+.cc-hero:has(.tb-build:hover, .tb-build:focus-visible, .tb-build[aria-expanded="true"]) .lift-build,
+.cc-hero:has(.tb-evolve:hover, .tb-evolve:focus-visible, .tb-evolve[aria-expanded="true"]) .lift-evolve { opacity: 1; filter: saturate(2.6) brightness(.97) contrast(1.06) drop-shadow(0 12px 14px rgba(22, 50, 90, .45)); }
+.cc-hero .think-spot { z-index: 2; }
+.cc-hero .think-spot::after { content: none; }  /* the lifted cloud replaces the underline */
+@media (prefers-reduced-motion: reduce) { .cc-hero .cloud-lift { transition: none; } }
+/* smaller gap between the last project card and this heading */
+#mind.mind { padding-top: clamp(28px, 3vw, 40px); }
+#work.home-work { padding-bottom: clamp(28px, 3vw, 40px); }
