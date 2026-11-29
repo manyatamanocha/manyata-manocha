@@ -6,9 +6,8 @@
 .mind button { font: inherit; color: inherit; cursor: pointer; }
 .mind button:focus-visible, .mind a:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
 
-.mind h2 { font: 700 clamp(30px, 6vw, 76px)/1.06 var(--mono); letter-spacing: -.055em; }
-.mind .mx-label { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; font: 700 13px var(--mono); text-transform: uppercase; letter-spacing: .16em; }
-.mx-label::before { content: ""; width: 44px; height: 1.5px; background: var(--ink); }
+.mind h2 { font: 700 clamp(42px, 5.6vw, 76px)/1.05 var(--mono); letter-spacing: -.04em; }  /* same size as the Projects heading */
+.mind .mx-motto { margin-top: 18px; font: 600 clamp(20px, 2.4vw, 32px)/1.3 var(--sans); letter-spacing: -.025em; }
 .mx-head { margin-bottom: clamp(40px, 5vw, 64px); }
 
 /* three panels, asymmetric */
