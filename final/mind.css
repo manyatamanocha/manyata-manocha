@@ -107,3 +107,22 @@
 .cc-hero .think-spot::after { content: ""; position: absolute; left: 27%; right: 27%; top: 80%; height: clamp(3px, .5vw, 6px); border-radius: 6px; background: var(--sun); transform: scaleX(0); transition: transform .25s ease; }
 .cc-hero .think-spot:focus-visible::after { transform: scaleX(1); }  /* keyboard users only */
 @media (prefers-reduced-motion: reduce) { .cc-hero .think-spot::after { transition: none; } }
+
+/* picture in the middle; when a cloud is open it slides left and the box sits on the right */
+.cc-stage { max-width: 1160px; margin: 0 auto clamp(40px, 6vw, 72px); padding: 0 20px; box-sizing: border-box; display: flex; flex-direction: column; align-items: stretch; }
+.mind .cc-stage .cc-hero { margin: -8px 0 0; }
+.cc-stage .think { max-width: none; margin: 24px 0 0; padding: 0; }
+.cc-stage:not(.is-open) .think { display: none; }
+.cc-stage .think-box { margin: 0; padding: clamp(20px, 2.6vw, 34px); }
+.cc-stage .think-box ul { gap: 18px 24px; }
+.cc-stage .think-box h3 { font-size: clamp(22px, 2.2vw, 30px); }
+@media (min-width: 901px) {
+  .cc-stage { flex-direction: row; align-items: center; }
+  .mind .cc-stage .cc-hero { flex: none; width: 68%; margin: -8px 0 0 16%; transition: width .6s cubic-bezier(.4,0,.2,1), margin-left .6s cubic-bezier(.4,0,.2,1); }
+  .mind .cc-stage.is-open .cc-hero { width: 40%; margin-left: 0; }
+  .cc-stage .think { flex: 1; min-width: 0; margin: 0 0 0 24px; }
+  .cc-stage .think-box { animation: think-side .45s .35s ease both; }
+}
+@keyframes think-side { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: none; } }
+@media (max-width: 680px) { .cc-stage { padding: 0 10px; } }
+@media (prefers-reduced-motion: reduce) { .mind .cc-stage .cc-hero { transition: none; } .cc-stage .think-box { animation: none; } }
