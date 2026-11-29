@@ -83,3 +83,20 @@
 @media (max-width: 480px) { .jn-toggle .btn { font-size: min(18.5px, 4.7vw); gap: 11px; padding: 12px 11px 12px 18px; } .jn-toggle .btn span { width: 42px; height: 42px; font-size: 25px; } .jn-toggle .jn-glove { width: 48px; height: 60px; right: -10px; top: 70%; } }
 @media (prefers-reduced-motion: reduce) { .jn-toggle .btn::before, .jn-spark, .jn-toggle .jn-glove { animation: none; } .jn-toggle .jn-glove { transform: rotate(-32deg); } }
 .jn-toggle .btn { isolation: isolate; }
+
+/* Wide boxes on desktop: line on the left, year and title beside the text. */
+@media (min-width: 861px) {
+  .jn-line, .jn-fill { left: 20px; }
+  .jn-plane { left: 20px; }
+  .jn-node { left: 20px; }
+  .jn-stage { margin-bottom: 24px; }
+  .jn-stage, .jn-stage:nth-child(odd), .jn-stage:nth-child(even) { justify-content: flex-end; }
+  .jn-card { width: calc(100% - 64px); }
+  .jn-card::after { display: none; }
+  .jn-core { display: flow-root; }
+  .jn-core > .jn-top, .jn-core > h2, .jn-core > .jn-where { float: left; clear: left; width: 290px; }
+  .jn-top { justify-content: flex-start; }
+  .jn-core h2 { margin-top: 18px; font-size: 24px; }
+  .jn-core > .jn-text { margin: 12px 0 0 330px; }
+  .jn-core > .jn-top + h2 + .jn-text, .jn-core > .jn-where + .jn-text { margin-top: 0; }
+}
