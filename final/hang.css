@@ -48,6 +48,10 @@
 .hps { display: block; font-size: 14px; line-height: 1.45; text-align: left; }
 .hps b { display: block; margin-bottom: 2px; font: 700 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: #b84e1d; }
 .hfoot { margin-top: auto; }
+/* a flower paper clip holds each card to the rope */
+ul.hang li.hitem:nth-child(n) { --drop: 22px; }
+.hang .hitem::after, .hang .hswing::before { display: none; }
+.hang .hclip { top: -8px; width: 32px; height: 68px; margin-left: -16px; border: 0; border-radius: 0; background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2040%2084%22%3E%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M10%2026%208.5%2066C8%2083%2031.5%2083%2031.5%2066V45C31.5%2033%2018%2033%2018%2045V57%22%20stroke%3D%22%23554842%22%20stroke-width%3D%226.4%22/%3E%3Cpath%20d%3D%22M10%2026%208.5%2066C8%2083%2031.5%2083%2031.5%2066V45C31.5%2033%2018%2033%2018%2045V57%22%20stroke%3D%22%23dc8478%22%20stroke-width%3D%223.6%22/%3E%3Cpath%20d%3D%22M31%2026C35%2036%2035%2046%2035%2059%22%20stroke%3D%22%23554842%22%20stroke-width%3D%226.4%22/%3E%3Cpath%20d%3D%22M31%2026C35%2036%2035%2046%2035%2059%22%20stroke%3D%22%23dc8478%22%20stroke-width%3D%223.6%22/%3E%3C/g%3E%3Cg%20fill%3D%22%23f5f1ee%22%20stroke%3D%22%23554842%22%20stroke-width%3D%223%22%3E%3Ccircle%20cx%3D%2220.0%22%20cy%3D%2210.0%22%20r%3D%227.6%22/%3E%3Ccircle%20cx%3D%2229.0%22%20cy%3D%2216.6%22%20r%3D%227.6%22/%3E%3Ccircle%20cx%3D%2225.6%22%20cy%3D%2227.2%22%20r%3D%227.6%22/%3E%3Ccircle%20cx%3D%2214.4%22%20cy%3D%2227.2%22%20r%3D%227.6%22/%3E%3Ccircle%20cx%3D%2211.0%22%20cy%3D%2216.6%22%20r%3D%227.6%22/%3E%3C/g%3E%3Cg%20fill%3D%22%23f5f1ee%22%3E%3Ccircle%20cx%3D%2220.0%22%20cy%3D%2210.0%22%20r%3D%227.6%22/%3E%3Ccircle%20cx%3D%2229.0%22%20cy%3D%2216.6%22%20r%3D%227.6%22/%3E%3Ccircle%20cx%3D%2225.6%22%20cy%3D%2227.2%22%20r%3D%227.6%22/%3E%3Ccircle%20cx%3D%2214.4%22%20cy%3D%2227.2%22%20r%3D%227.6%22/%3E%3Ccircle%20cx%3D%2211.0%22%20cy%3D%2216.6%22%20r%3D%227.6%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2219.5%22%20r%3D%229%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2219.5%22%20r%3D%225.4%22%20fill%3D%22%23fbb7bd%22%20stroke%3D%22%23554842%22%20stroke-width%3D%221.5%22/%3E%3C/svg%3E") center / contain no-repeat; filter: drop-shadow(0 2px 2px rgba(22, 22, 22, .25)); pointer-events: none; }
 /* horizontal cards: delete from here to the end to go back to upright cards */
 .hang { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .hang .hitem:nth-child(n) { --drop: 32px; }
@@ -69,3 +73,6 @@
 .hang-head img { width: clamp(154px, 16.3vw, 204px); }
 @media (min-width: 1300px) { .hang-head > div { left: -60px; } }
 @media (max-width: 860px) { .hang-head img { width: 122px; } }
+/* keep the card text clear of the clip */
+.hang .hback { padding-top: 34px; }
+@media (max-width: 760px) { .hang .hfront { padding-top: 34px; } }
