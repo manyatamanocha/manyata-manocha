@@ -101,3 +101,9 @@
 .cc-hero .think-spot:hover, .cc-hero .think-spot[aria-expanded="true"] { box-shadow: 0 0 0 3px #e46f3a; }
 .cc-hero .think-spot:focus-visible { outline: 3px solid #e46f3a; outline-offset: 3px; }
 .cc-hero .think-spot[aria-expanded="true"] { opacity: 1; }
+@media (min-width: 761px) { .mind .cc-hero { width: 68%; margin-inline: auto; } }  /* picture and cloud buttons together, smaller on wider screens; full width on phones */
+/* no outline on the clouds: a hand pointer shows they can be clicked */
+.cc-hero .think-spot, .cc-hero .think-spot:hover, .cc-hero .think-spot[aria-expanded="true"], .cc-hero .think-spot:focus-visible { border-radius: 0; background: transparent; box-shadow: none; outline: none; opacity: 1; cursor: pointer; }
+.cc-hero .think-spot::after { content: ""; position: absolute; left: 27%; right: 27%; top: 80%; height: clamp(3px, .5vw, 6px); border-radius: 6px; background: var(--sun); transform: scaleX(0); transition: transform .25s ease; }
+.cc-hero .think-spot:focus-visible::after { transform: scaleX(1); }  /* keyboard users only */
+@media (prefers-reduced-motion: reduce) { .cc-hero .think-spot::after { transition: none; } }
