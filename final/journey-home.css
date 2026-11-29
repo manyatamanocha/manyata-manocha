@@ -69,3 +69,17 @@
 @keyframes jn-ring { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(1.14, 1.5); opacity: 0; } }
 @media (max-width: 480px) { .jn-toggle .btn { gap: 10px; padding: 9px 9px 9px 16px; } .jn-toggle .btn span { width: 32px; height: 32px; font-size: 19px; } }
 @media (prefers-reduced-motion: reduce) { .jn-toggle .btn span, .jn-toggle .btn::after { animation: none; } .jn-toggle .btn { box-shadow: 0 0 0 5px rgba(228,111,58,.35), 5px 5px 0 var(--line); } }
+
+/* 30% bigger, with a moving shine and a gloved hand that taps. */
+.jn-toggle .btn { font-size: 22px; gap: 18px; padding: 17px 16px 17px 31px; box-shadow: 5px 5px 0 var(--line), 0 0 28px rgba(255,170,90,.75); }
+.jn-toggle .btn span { width: 49px; height: 49px; font-size: 29px; }
+.jn-toggle .btn::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(110deg, transparent 38%, rgba(255,196,120,.55) 45%, rgba(255,255,255,.95) 50%, rgba(255,196,120,.55) 55%, transparent 62%) no-repeat; background-size: 250% 100%; z-index: -1; animation: jn-shine 2.2s linear infinite; }
+.jn-toggle .btn { background: linear-gradient(180deg, #ffe3cc, #ffc9a0); }
+.jn-toggle .jn-glove { position: absolute; z-index: 2; width: 58px; height: 72px; right: -26px; top: 62%; pointer-events: none; transform-origin: 30% 20%; animation: jn-tap 1.6s ease-in-out infinite; filter: drop-shadow(0 4px 5px rgba(22,50,90,.3)); }
+.jn-spark { animation: jn-spark 1.6s ease-in-out infinite; }
+@keyframes jn-shine { 0% { background-position: 130% 0; } 70%, 100% { background-position: -30% 0; } }
+@keyframes jn-tap { 0%, 100% { transform: translate(6px, 8px) rotate(-32deg); } 45% { transform: translate(-3px, -4px) rotate(-32deg) scale(.92); } }
+@keyframes jn-spark { 0%, 25%, 75%, 100% { opacity: 0; } 45%, 55% { opacity: 1; } }
+@media (max-width: 480px) { .jn-toggle .btn { font-size: min(18.5px, 4.7vw); gap: 11px; padding: 12px 11px 12px 18px; } .jn-toggle .btn span { width: 42px; height: 42px; font-size: 25px; } .jn-toggle .jn-glove { width: 48px; height: 60px; right: -10px; top: 70%; } }
+@media (prefers-reduced-motion: reduce) { .jn-toggle .btn::before, .jn-spark, .jn-toggle .jn-glove { animation: none; } .jn-toggle .jn-glove { transform: rotate(-32deg); } }
+.jn-toggle .btn { isolation: isolate; }
