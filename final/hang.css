@@ -65,7 +65,10 @@ ul.hang li.hitem:nth-child(n) { --drop: 22px; }
   .hfront > .hfoot { grid-row: 6; align-self: end; }
   .hfront .hpic img { object-position: 50% 0; }
 }
-@media (max-width: 1040px) { .hang { grid-template-columns: minmax(0, 1fr); } .hang .hitem:nth-child(n) { --drop: 32px; } }
+/* narrower windows: keep two wide cards per row by drawing the whole line smaller */
+@media (max-width: 1099px) { .hang { zoom: .86; } .hang .hitem { padding: 0 10px; } }
+@media (max-width: 939px) { .hang { zoom: .75; } .hang .hitem { padding: 0 6px; } }
+@media (max-width: 759px) { .hang { zoom: 1; grid-template-columns: minmax(0, 1fr); } .hang .hitem { padding: 0 8px; } .hang .hitem:nth-child(n) { --drop: 32px; } }
 @media (max-width: 560px) { .hang .hfront { min-height: 500px; } }
 @media (max-width: 860px) { .hang-head img { width: 102px; } }
 /* heading a little to the left, cartoon 20% bigger */
