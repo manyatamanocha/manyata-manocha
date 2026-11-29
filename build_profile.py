@@ -14,7 +14,7 @@ SITE = "https://manyata-manocha.vercel.app"
 EMAIL = "manyata126@gmail.com"
 OUT = HERE / "final" / "Manyata_Manocha_Profile.pdf"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-ORDER = ["pwc", "adhikaar", "vantage", "shravan", "hamsty", "teammates"]
+ORDER = ["pwc", "adhikaar", "vantage", "shravan", "hamsty", "teammates", "palmonas"]
 
 
 def read(name):
@@ -92,6 +92,8 @@ h4 { break-after: avoid; }
 .link { font-size: 9pt; }
 .shot { margin: 9pt 0; border: 2px solid #161616; box-shadow: 4px 4px 0 #161616; }
 #hamsty .shot img { object-fit: contain; }
+#palmonas .shot { background: #2a1424; }
+#palmonas .shot img { object-fit: contain; }
 .shot img { display: block; width: 100%; max-height: 82mm; object-fit: cover; object-position: top; }
 .statvis, .flowvis { padding: 12pt; }
 .statvis > span { font-size: 34pt; color: #e46f3a; display: block; }
