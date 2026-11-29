@@ -54,3 +54,6 @@
   .ct-mark[style*="right:1.6%"] { right: 13% !important; }
 }
 @media (prefers-reduced-motion: reduce) { .ct-btn { transition: none; } .ct-btn:hover { transform: none; } }
+/* download profile button: fourth item in the contact bar */
+.ct-dl { border: 2px solid var(--ct-ink); background: #fff; color: var(--ct-ink); white-space: nowrap; }
+@media (min-width: 861px) { .ct-bar { width: max(70%, 800px); max-width: 88%; } }

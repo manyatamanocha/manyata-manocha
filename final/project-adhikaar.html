@@ -398,8 +398,10 @@
     .tiles > li:nth-child(4), .tiles > li:nth-child(5), .tiles > li:nth-child(6) { grid-column: auto; grid-row: auto; }
     .thumb.phone { aspect-ratio: auto; height: 260px; } .thumb.phone img { object-fit: contain; width: auto; height: 260px; margin-inline: auto; } }
   @media (max-width: 640px) { .tiles { grid-template-columns: minmax(0, 1fr); } }
-</style></head><body><div class="wrap">  <nav class="nav" aria-label="Top">
-    <div class="links"><a href="./#about">About</a><a href="./#work">Projects</a><a href="./#contact">Contact</a><a href="resume.html">Resume ↗</a></div>
+</style><style>/* download profile button: keep the plain header links, and show Resume too on phones */
+.nav .links { flex-wrap: wrap; justify-content: flex-end; }
+.nav .links a:nth-last-child(2) { display: inline-block; }</style></head><body><div class="wrap">  <nav class="nav" aria-label="Top">
+    <div class="links"><a href="./#about">About</a><a href="./#work">Projects</a><a href="./#contact">Contact</a><a href="resume.html">Resume ↗</a><a class="dl" href="Manyata_Manocha_Profile.pdf" download>Download profile ↓</a></div>
   </nav>
 
 <a class="back" href="./#work">← Back to projects</a><section class="case" id="adhikaar" aria-labelledby="t-adhikaar">
