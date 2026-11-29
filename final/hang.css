@@ -79,3 +79,13 @@ ul.hang li.hitem:nth-child(n) { --drop: 22px; }
 /* keep the card text clear of the clip */
 .hang .hback { padding-top: 34px; }
 @media (max-width: 760px) { .hang .hfront { padding-top: 34px; } }
+/* heading and cards on the left, the laptop cartoon in her own column on the right */
+@media (min-width: 900px) {
+  #work.home-work { display: grid; grid-template-columns: minmax(0, 1fr) clamp(140px, 15vw, 230px); align-content: start; column-gap: 8px; width: 100vw; max-width: none; margin-left: calc(50% - 50vw); padding-left: max(24px, calc(50vw - 720px)); padding-right: max(20px, calc(50vw - 720px)); box-sizing: border-box; }
+  #work .hang-head { display: contents; }
+  #work .hang-head > div { grid-column: 1; grid-row: 1; left: 0; margin: 0 0 18px 8px; }
+  #work .hang-head img { grid-column: 2; grid-row: 2; align-self: start; justify-self: center; width: 100%; margin-top: 18px; }
+  #work .hang { grid-column: 1; grid-row: 2; width: 100%; max-width: none; margin: 0; }
+}
+@media (min-width: 900px) and (max-width: 1099px) { #work .hang { zoom: .72; } }
+@media (min-width: 1100px) and (max-width: 1299px) { #work .hang { zoom: .86; } }
