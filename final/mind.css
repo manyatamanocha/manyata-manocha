@@ -138,3 +138,11 @@
 /* smaller gap between the last project card and this heading */
 #mind.mind { padding-top: clamp(28px, 3vw, 40px); }
 #work.home-work { padding-bottom: clamp(28px, 3vw, 40px); }
+/* open state: shrink the mascot by 15% only, and use the empty space at the screen edges */
+@media (min-width: 901px) {
+  .mind .cc-stage .cc-hero { transition: width .6s cubic-bezier(.4,0,.2,1), margin .6s cubic-bezier(.4,0,.2,1); }
+  .mind .cc-stage.is-open .cc-hero { width: 57.8%; margin-left: max(calc(50% - 50vw), -200px); }  /* 68% x 0.85 */
+  .cc-stage.is-open .think { margin: 0 calc(50% - 50vw + 24px) 0 8px; }
+  .cc-stage .think-box { max-width: 680px; }
+}
+@media (min-width: 901px) and (max-width: 1279px) { .cc-stage .think-box ul { grid-template-columns: minmax(0, 1fr); gap: 12px; } .cc-stage .think-box { padding: 22px 20px; } }
