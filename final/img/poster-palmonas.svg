@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#2a1424"/>
+<g font-family="Menlo, 'Space Mono', monospace" font-weight="700">
+<text x="80" y="130" font-size="34" fill="#ff9a68">Unofficial concept</text>
+<text x="80" y="330" font-size="96" fill="#fff6ee">Palmonas</text>
+<text x="80" y="440" font-size="96" fill="#fff6ee">concept</text>
+<text x="80" y="690" font-size="32" fill="#f6dce5">Landing page + Style Studio</text>
+</g>
+<!-- original drawing: a pendant necklace and a ring -->
+<g fill="none" stroke="#e8c26a" stroke-width="8" stroke-linecap="round">
+<path d="M730 90C730 320 800 450 920 450S1110 320 1110 90" stroke-dasharray="1 20" stroke-width="13"/>
+<path d="M920 450v36"/>
+<path d="M920 486l52 62-52 92-52-92z" fill="#f4a9bd" stroke-linejoin="round"/>
+<path d="M868 548h104M896 548l24-62 24 62-24 92z" stroke-width="4"/>
+<ellipse cx="760" cy="640" rx="76" ry="66" stroke-width="14"/>
+<path d="M736 560l24-30 24 30-24 18z" fill="#fff6ee" stroke-linejoin="round" stroke-width="5"/>
+</g>
+</svg>
