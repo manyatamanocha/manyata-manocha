@@ -146,3 +146,5 @@
   .cc-stage .think-box { max-width: 680px; }
 }
 @media (min-width: 901px) and (max-width: 1279px) { .cc-stage .think-box ul { grid-template-columns: minmax(0, 1fr); gap: 12px; } .cc-stage .think-box { padding: 22px 20px; } }
+.mind .cc-head h2 { text-align: center; }  /* heading in the middle of the page */
+.mind .cc-head p.cc-hint { margin: 14px auto 0; max-width: none; text-align: center; font: 600 clamp(15px, 1.7vw, 21px)/1.4 var(--sans); color: var(--dim); }
