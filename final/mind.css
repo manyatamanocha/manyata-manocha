@@ -71,3 +71,33 @@
 .mind .cc:focus { outline: none; }
 .mind .cc:target { transform: translate(-4px, -4px); box-shadow: 8px 8px 0 var(--line); }
 @media (prefers-reduced-motion: reduce) { .cc-spot { transition: none; } }
+
+/* boxes that open from the thought clouds */
+.think { max-width: 1120px; margin: 30px auto 0; padding: 0 20px; box-sizing: border-box; }
+.think-box { margin-top: 28px; padding: clamp(24px, 4vw, 44px); border: 2px solid var(--line); border-radius: 22px; background: var(--paper); box-shadow: 6px 6px 0 var(--line); animation: think-in .35s ease both; }
+.think-box[hidden] { display: none; }
+.think-box h3 { margin: 0 0 8px; font: 700 clamp(24px, 3vw, 36px)/1.2 var(--mono); }
+.think-lede { margin: 0 0 28px; font-size: 18px; line-height: 1.6; color: var(--dim); }
+.think-box ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 36px; margin: 0; padding: 0; list-style: none; }
+.think-box li { border-top: 2px solid #e46f3a; padding-top: 14px; }
+.think-box h4 { margin: 0 0 6px; font: 700 17px/1.35 var(--mono); }
+.think-box li p { margin: 0; font-size: 15.5px; line-height: 1.6; }
+.think-instinct { margin: 32px 0 0; font: 700 clamp(18px, 2vw, 23px)/1.4 var(--mono); color: #b84e1d; }
+@keyframes think-in { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+.mind .think-box h3 { margin: 0 0 10px; }
+.mind .think-box .think-lede { margin: 0 0 30px; }
+.mind .think-box .think-instinct { margin: 34px 0 0; }
+.mind .think-box li h4 { margin: 0 0 6px; }
+.mind .think-box li p { margin: 0; }
+.think-box { position: relative; }
+.think-close { position: absolute; top: 14px; right: 14px; padding: 8px 14px; border: 2px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font: 700 13px var(--mono); cursor: pointer; }
+.think-close:hover { background: #fbe0cd; }
+.think-close:focus-visible { outline: 3px solid #e46f3a; outline-offset: 3px; }
+.mind .think-box h3 { padding-right: 110px; }
+@media (max-width: 680px) { .think { padding: 0 8px; } .think-box { padding: 24px 20px; } .think-box ul { grid-template-columns: minmax(0, 1fr); } .mind .think-box h3 { padding-right: 0; margin-top: 36px; } }
+@media (prefers-reduced-motion: reduce) { .think-box { animation: none; } }
+/* the clouds in the picture are the buttons */
+.cc-hero .think-spot { padding: 0; border: 0; background: transparent; cursor: pointer; }
+.cc-hero .think-spot:hover, .cc-hero .think-spot[aria-expanded="true"] { box-shadow: 0 0 0 3px #e46f3a; }
+.cc-hero .think-spot:focus-visible { outline: 3px solid #e46f3a; outline-offset: 3px; }
+.cc-hero .think-spot[aria-expanded="true"] { opacity: 1; }
