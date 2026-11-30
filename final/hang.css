@@ -133,3 +133,17 @@ ul.hang li.hitem:nth-child(n) { --drop: 22px; }
 .hang .hbadge { justify-content: center; padding-top: 32px; }
 .hang .hbadge img { display: block; width: min(100%, 340px); height: auto; }
 @media (max-width: 759px) { .hang .hbadge::before { display: none; } .hang .hbadge img { width: min(80%, 300px); } }
+/* rows of 2, 3 and 2 cards on wider screens, with the badge centred underneath */
+@media (min-width: 900px) {
+  #work ul.hang { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  #work ul.hang > li.hitem { grid-column: span 3; }
+  #work ul.hang > li.hitem:nth-child(n+3):nth-child(-n+5) { grid-column: span 2; align-self: stretch; }
+  /* the middle row has three narrower cards, so their contents stack */
+  #work ul.hang > li.hitem:nth-child(n+3):nth-child(-n+5) .hswing { flex: 1; display: flex; flex-direction: column; }
+  #work ul.hang > li.hitem:nth-child(n+3):nth-child(-n+5) .hcard { flex: 1; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto 1fr auto; padding-inline: 18px; }
+  #work ul.hang > li.hitem:nth-child(n+3):nth-child(-n+5) .hright { margin-top: 18px; }
+  #work ul.hang > li.hbadge { grid-column: 1 / -1; padding-top: 0; }
+  #work ul.hang > li.hbadge::before, #work ul.hang > li.hbadge::after { display: none; }
+  #work ul.hang > li.hbadge img { width: 240px; }
+}
+@media (min-width: 900px) { #work ul.hang > li.hitem:nth-child(n+3):nth-child(-n+5) .hprod { column-gap: 6px; } #work ul.hang > li.hitem:nth-child(n+3):nth-child(-n+5) .hprod a { font-size: 11.5px; } }
