@@ -165,3 +165,6 @@
 
 /* 13 Dec: "From Curiosity to Creation" heading moved a bit lower (was 28-40px). */
 #mind.mind { padding-top: clamp(56px, 6vw, 80px); }
+/* 13 Dec: heading and hint 25% smaller (were min(clamp(33.6px,4.48vw,60.8px),6.7cqw) and clamp(15px,1.7vw,21px)). */
+.mind .cc-head h2 { font-size: min(clamp(25.2px, 3.36vw, 45.6px), 5.025cqw); }
+.mind .cc-head p.cc-hint { font-size: clamp(12px, 1.275vw, 15.75px); }
