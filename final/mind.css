@@ -162,3 +162,6 @@
   .cc-stage .think-close { top: 12px; right: 12px; padding: 6px 12px; }
 }
 @media (min-width: 901px) and (max-width: 1279px) { .cc-stage .think-box ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; } .cc-stage .think-box { padding: 18px 16px; } }
+
+/* 13 Dec: "From Curiosity to Creation" heading moved a bit lower (was 28-40px). */
+#mind.mind { padding-top: clamp(56px, 6vw, 80px); }
