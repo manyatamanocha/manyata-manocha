@@ -1,0 +1,28 @@
+/* Premium pass: fewer fonts, calmer motion, cleaner text. Loaded last, so it overrides earlier files. */
+
+/* 1. Two fonts only: Space Mono for headings, IBM Plex Sans for text. */
+.contact .ct-title { font-family: var(--mono); font-weight: 700; letter-spacing: -0.05em; font-size: clamp(26px, 4.4vw, 64px); }
+
+/* 3. Calmer motion. Cards hang still and lift a little on hover. */
+.hswing, .hitem:nth-child(even) .hswing { animation: none; transform: none; transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+.hitem:hover .hswing, .hitem:focus-within .hswing { transform: translateY(-6px); }
+
+/* Journey button: only the hand taps, slower. No shine, ring or bobbing arrow. */
+.jn-toggle .btn::before, .jn-toggle .btn::after { animation: none; display: none; }
+.jn-toggle .btn span { animation: none; }
+.jn-toggle .btn { box-shadow: 5px 5px 0 var(--line); }
+.jn-toggle .jn-glove { animation-duration: 2.6s; }
+
+/* Content rises gently into view once, while you scroll. premium.js adds the classes. */
+.rv { opacity: 0; transform: translate3d(0, 28px, 0); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+.rv.rv-in { opacity: 1; transform: none; }
+
+/* 7. Even word spacing: left-aligned paragraphs instead of justified. */
+#about .ab-text, #about p, body .exp-grid .lead { text-align: left; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hswing { transition: none; }
+  .hitem:hover .hswing, .hitem:focus-within .hswing { transform: none; }
+  .jn-toggle .jn-glove { animation: none; }
+  .rv { opacity: 1; transform: none; transition: none; }
+}
